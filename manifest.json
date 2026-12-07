@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Katakana Goggles",
+  "version": "1.0.0",
+  "description": "Rewrite English web pages in katakana, by pronunciation, to practice reading katakana.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "background": { "service_worker": "src/background.js" },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Katakana Goggles",
+    "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png" }
+  },
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/engine.js", "src/content.js"],
+      "css": ["src/content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    { "resources": ["data/cmudict.txt"], "matches": ["<all_urls>"] }
+  ],
+  "commands": {
+    "toggle-katakana": {
+      "suggested_key": { "default": "Alt+Shift+K" },
+      "description": "Toggle katakana on the current page"
+    }
+  }
+}

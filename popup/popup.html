@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="logo" aria-hidden="true">カ</div>
+    <div>
+      <h1>Katakana Goggles</h1>
+      <p class="host" id="host"></p>
+    </div>
+  </header>
+
+  <main id="main">
+    <label class="row big">
+      <span>Katakana on this page</span>
+      <input type="checkbox" class="switch" id="enabled">
+    </label>
+    <label class="row">
+      <span>Always on for <b id="host2"></b></span>
+      <input type="checkbox" class="switch small" id="auto">
+    </label>
+    <p class="stats" id="stats"></p>
+
+    <h2>Show the English</h2>
+    <div class="seg" role="radiogroup">
+      <input type="radio" name="mode" value="hover" id="m-hover"><label for="m-hover">On hover</label>
+      <input type="radio" name="mode" value="ruby" id="m-ruby"><label for="m-ruby">Above each word</label>
+    </div>
+
+    <h2>Options</h2>
+    <label class="check"><input type="checkbox" id="romaji"> Romaji in the hover tip</label>
+    <label class="check"><input type="checkbox" id="markGuesses"> Underline guessed words</label>
+    <label class="check"><input type="checkbox" id="vStyle"> Write “v” as ヴ (ヴィデオ) instead of ブ</label>
+  </main>
+
+  <p class="unavailable" id="unavailable" hidden>Chrome doesn’t let extensions run on this page. Try a regular website.</p>
+
+  <footer><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>K</kbd> toggles the page</footer>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Build inputs that aren't redistributed here
+*.ttf
+*.otf
+cmudict.dict
+
+# Packaged builds for the Chrome Web Store
+*.zip
+*.crx
+*.pem
