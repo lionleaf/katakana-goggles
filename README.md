@@ -2,6 +2,8 @@
 
 *Put them on and the English web turns into katakana.*
 
+![Hacker News front page rewritten in katakana, with the hover tip showing "News · nyūzu"](docs/screenshot.png)
+
 A Chrome extension for practicing **katakana reading fluency**. It rewrites the English on a web page in katakana, so you can read articles you'd read anyway while training your eyes on katakana.
 
 > **This is a reading-practice tool, not a translator or a dictionary.** It doesn't translate anything. English stays English, just written in a different script. Its katakana is generated automatically and is often *not* how Japanese actually writes a word. Read the warnings below before relying on anything it shows you.
